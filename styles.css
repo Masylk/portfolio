@@ -123,6 +123,8 @@ header {
     overflow: hidden;
     box-shadow: var(--shadow);
     transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
 }
 
 .project-card:hover {
@@ -143,6 +145,7 @@ header {
 
 .project-content {
     padding: 1.5rem;
+    flex-grow: 1;
 }
 
 .project-content h3 {
@@ -174,6 +177,8 @@ header {
 .project-links {
     display: flex;
     gap: 1rem;
+    padding: 1rem 1.5rem;
+    background: var(--light-bg);
 }
 
 .project-link {
@@ -189,6 +194,14 @@ header {
 
 .project-link:hover {
     background: var(--secondary-color);
+}
+
+.project-link:disabled {
+    background: #e2e8f0;
+    color: #64748b;
+    cursor: not-allowed;
+    border: none;
+    font-style: italic;
 }
 
 /* About Section */
