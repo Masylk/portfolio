@@ -118,7 +118,7 @@ header {
 }
 
 .project-card {
-    background: var(--white);
+    background: white;
     border-radius: 8px;
     overflow: hidden;
     box-shadow: var(--shadow);
